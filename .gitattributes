@@ -1,0 +1,6 @@
+# Normaliza quebras de linha automaticamente para arquivos de texto
+* text=auto
+
+# Força LF em scripts e arquivos comuns de projeto
+*.sh text eol=lf
+*.bat text eol=crlf
